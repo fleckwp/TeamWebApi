@@ -1,0 +1,6 @@
+@TeamWebApi_HostAddress = http://localhost:5221
+
+GET {{TeamWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
